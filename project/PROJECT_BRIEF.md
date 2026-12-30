@@ -1,4 +1,4 @@
-# Project Brief — MTL-SOLO-AI-001
+# Project Brief — MTL-SOLO-AI-051
 
 ## 1. Business context
 Incoming supplier invoices arrive in several layouts and image-quality conditions. Staff retype key fields into an invoice register before approval. Errors require manual correction and delay processing. The supervisor wants a small, auditable extraction prototype—not automatic payment approval.

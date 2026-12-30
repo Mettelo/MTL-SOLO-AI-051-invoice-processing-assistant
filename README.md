@@ -1,4 +1,4 @@
-# MTL-SOLO-AI-001 — AI Invoice Processing Assistant
+# MTL-SOLO-AI-051 — AI Invoice Processing Assistant
 
 **Mettelo Solo Project** | Artificial Intelligence | Intermediate | 7–10 days | 1 participant
 
@@ -70,8 +70,12 @@ The core solution must be achievable without a required paid API, cloud subscrip
 - [Local build guide](project/LOCAL_BUILD_GUIDE.md)
 - [Data source register](data/SOURCE_REGISTER.md)
 
+## Repository identity
+
+Catalogue ID: `MTL-SOLO-AI-051`. Intended canonical repository name: `MTL-SOLO-AI-051-invoice-processing-assistant`. Until the GitHub repository is renamed, its current URL remains valid.
+
 ## Solo submission
-This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-AI-001-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
+This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-AI-051-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
 
 ## Scope boundary
 No live finance systems, real invoices, payments, vendor validation, fine-tuning or paid API. Synthetic data does not prove real-invoice performance.
