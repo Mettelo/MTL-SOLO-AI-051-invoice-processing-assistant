@@ -1,12 +1,15 @@
 # Data Sources and Acquisition
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 ## Required dataset
 **InvoiceOCR-Synth (synthetic invoice/receipt images with ground-truth labels)**
 
 https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic
 
 ## Acquisition steps
-Use the dataset card Files tab or `datasets.load_dataset("alamgirqazi/invoice-ocr-synthetic", split="train")`. The Parquet records include images, quality variants and 32 annotation fields. Filter invoice types if identifiable; inspect the label schema and document mapping. Select 60–120 distinct underlying documents (not variants of the same document across splits), with a fixed seed; record selected IDs and conditions.
+Use the bounded streaming helper `python data/download_invoice_sample.py --count 60 --seed 42` (run from project root); see the download guide. Full Parquet shards are optional. The Parquet records include images, quality variants and 32 annotation fields. Filter invoice types if identifiable; inspect the label schema and document mapping. Select 60–120 distinct underlying documents (not variants of the same document across splits), with a fixed seed; record selected IDs and conditions.
 
 1. Record publisher, exact selected dataset/file/version URL and date of access before processing.
 2. Preserve the source file locally in `data/raw/`; inspect the original headers and source notes. For generated sample data retain version/seed/configuration. Record file size and SHA-256 where practical.

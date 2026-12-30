@@ -13,16 +13,9 @@ This guide is designed for a participant who has completed a course or bootcamp 
 
 ## Milestone 1 — First working session (30–90 minutes, excluding large downloads/installation)
 
-1. Open [InvoiceOCR-Synth](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic). Read the dataset card, then select **Files and versions** to locate the data, or use the Python approach below.
-2. Install `datasets` and use:
-   ```python
-   from datasets import load_dataset
-   ds = load_dataset("alamgirqazi/invoice-ocr-synthetic", split="train")
-   print(ds.column_names)
-   print(ds.features)
-   print(ds[0]["file_name"], ds[0]["quality"])
-   ```
-3. Examine available document types and labels; select invoice records, preferably clean images first. Group quality variants by underlying document ID (inspect `file_name` and confirm the grouping rather than assuming every image is independent). Keep 60–120 unique documents, at least 20 reserved for testing. Record IDs and source revision.
+1. Use the [download and access guide](../data/DOWNLOAD_GUIDE.md) and bounded streaming helper, or direct Parquet links if a full download is practical.
+2. Verify the acquired clean PNG and JSONL annotation. Select 60–120 underlying IDs, grouping variants; reserve at least 20 test IDs.
+3. Record source revision, seed, selected IDs and successful acquisition. Do not proceed without actual images and annotations.
 
 1. Confirm your file can be opened (or queried) and inspect the first few rows or records.
 2. Write down the field names, units, source date, data grain and apparent quality issues. Record source provenance in the [data source documentation](../data/README.md).

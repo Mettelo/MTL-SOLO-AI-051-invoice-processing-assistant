@@ -14,18 +14,21 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Direct labels only (JSON)](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic/resolve/main/ground_truth_released.json?download=true)
+- [Direct image shard 1 (Parquet)](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic/resolve/main/data/train-00000-of-00002.parquet?download=true)
+- [Direct image shard 2 (Parquet)](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic/resolve/main/data/train-00001-of-00002.parquet?download=true)
+
+**Use the [bounded streaming helper](data/download_invoice_sample.py) instead of downloading both large Parquet shards.** Install `datasets huggingface_hub pillow pyarrow`, then run `python data/download_invoice_sample.py --count 60 --seed 42` from the repository root. The labels-only file cannot be used for OCR by itself.
+
+
+
 **Dataset:** [InvoiceOCR-Synth (synthetic invoice/receipt images with ground-truth labels)](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic).
 
-1. Open [InvoiceOCR-Synth](https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic). Read the dataset card, then select **Files and versions** to locate the data, or use the Python approach below.
-2. Install `datasets` and use:
-   ```python
-   from datasets import load_dataset
-   ds = load_dataset("alamgirqazi/invoice-ocr-synthetic", split="train")
-   print(ds.column_names)
-   print(ds.features)
-   print(ds[0]["file_name"], ds[0]["quality"])
-   ```
-3. Examine available document types and labels; select invoice records, preferably clean images first. Group quality variants by underlying document ID (inspect `file_name` and confirm the grouping rather than assuming every image is independent). Keep 60–120 unique documents, at least 20 reserved for testing. Record IDs and source revision.
+1. Open the [download and access guide](data/DOWNLOAD_GUIDE.md) and run the bounded streaming helper, or use the direct Parquet links if a full download is practical.
+2. Open a clean PNG and its JSONL annotation; inspect the actual fields and source revision. The script selects 60 eligible distinct invoice IDs and five paired quality variants; it does not perform OCR.
+3. Retain at least 20 held-out underlying IDs, with variants grouped together; freeze split before analysis. Record the source revision and acquired count.
 
 **What to look for:** Document/image identifier; image; quality/variant; invoice reference, invoice date, supplier name, total amount (map to actual annotation columns; distinguish invoice vs receipt; only choose fields confirmed populated).
 
