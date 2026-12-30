@@ -1,0 +1,25 @@
+# Data Sources and Acquisition
+
+## Required dataset
+**InvoiceOCR-Synth (synthetic invoice/receipt images with ground-truth labels)**
+
+https://huggingface.co/datasets/alamgirqazi/invoice-ocr-synthetic
+
+## Acquisition steps
+Use the dataset card Files tab or `datasets.load_dataset("alamgirqazi/invoice-ocr-synthetic", split="train")`. The Parquet records include images, quality variants and 32 annotation fields. Filter invoice types if identifiable; inspect the label schema and document mapping. Select 60–120 distinct underlying documents (not variants of the same document across splits), with a fixed seed; record selected IDs and conditions.
+
+1. Record publisher, exact selected dataset/file/version URL and date of access before processing.
+2. Preserve the source file locally in `data/raw/`; inspect the original headers and source notes. For generated sample data retain version/seed/configuration. Record file size and SHA-256 where practical.
+3. Record the fixed scope/subset, data grain, field mapping and actual rows retained. Save derived or cleaned records to `data/processed/`; use relative/configurable paths.
+4. Complete the [source manifest](metadata/SOURCE_MANIFEST.md) and data dictionary. If the official download changes or necessary fields are unavailable, stop and report it before using an alternative; use only documented fallback options in the brief.
+
+## Key fields and grain
+Document/image identifier; image; quality/variant; invoice reference, invoice date, supplier name, total amount (map to actual annotation columns; distinguish invoice vs receipt; only choose fields confirmed populated).
+
+## Licence and attribution
+CC BY 4.0; credit alamgirqazi and the dataset DOI 10.57967/hf/9733; describe modifications. Source images are synthetic, not actual supplier records.
+
+For CC BY 4.0 information see https://creativecommons.org/licenses/by/4.0/. For OGL see https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Record any asset-specific exception and keep upstream notices if redistribution is permitted. Source-link access is used by default: this specification does not mirror raw data, and does not give permission to redistribute files beyond their upstream licences. No personal/confidential data may be added; no re-identification. Keep business context clearly labelled as fictional.
+
+## Data handling
+Do not commit bulk source data, model weights, secrets or personal information. Record acquisition and transformation commands. Preserve source codes and note missingness, revisions, measurement definition, sampling and limitations. A small derived aggregate may be included if licence and privacy checks permit it.
