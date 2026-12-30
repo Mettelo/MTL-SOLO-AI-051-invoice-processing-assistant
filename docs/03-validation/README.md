@@ -1,12 +1,13 @@
-# Validation and evidence
+# Validation and assurance
 
-## Your required work
-Validate date/amount formats, abstain on missing or ambiguous fields, and mark records needing human review. Never initiate payments or infer missing numbers.
+Run all tests in [acceptance criteria](../../project/ACCEPTANCE_CRITERIA.md), complete `test_results.csv` with actual results, and attach independently calculated evidence. Record evaluator, timestamp, environment, defects and retests. Do not convert NOT RUN to PASS without proof.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+| Test ID | Procedure | Expected observable result |
+|---|---|---|
+| T1 Split integrity | Intersect underlying IDs between train/dev and test. | Zero overlap; each evaluated source maps to one group. |
+| T2 Invalid values | Fixture `2026-02-30`, `ABC` amount and missing invoice ref. | Null/invalid with explicit reason and review=true; no forced values. |
+| T3 Ground-truth check | Manually compare 5 held-out field values against labels and originals. | Independent comparison agrees with reported matches; disagreements documented. |
+| T4 Robustness | Compare two available quality variants of at least 5 same-document IDs, outside primary count. | Report per-variant accuracy without counting duplicates as independent; if absent mark blocked with evidence. |
+| T5 Clean rerun | Run extraction and scoring from frozen test manifest. | Same test IDs and deterministic metrics; model variation documented. |
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Report K1–K4 per [success metrics](../../project/SUCCESS_METRICS.md).

@@ -1,14 +1,7 @@
-# Implementation
+# Implementation and output contract
 
-## Your required work
-Build a local OCR baseline using Tesseract/PaddleOCR or another free local engine. Extract the four fields with documented rules or lightweight locally runnable AI; output a structured JSON/CSV register.
+`src/extract.py` or equivalent, `outputs/invoice_register.csv` — runnable baseline and improved extractor, structured register and error handling.
 
-Split by underlying document ID or template group to prevent quality-variant leakage; keep at least 20 distinct documents as untouched test cases. Use quality variants for robustness testing when available.
+`outputs/invoice_register.csv`: document_id, method, invoice_reference, invoice_date_iso, supplier_name, total_amount, currency_if_known, review_required, review_reason; null for unknown. `evaluation/field_results.csv`: document_id, quality, field, truth, raw_prediction, normalised_prediction, match, review_required. Do not include labels in model inputs.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
-
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Record exact runnable commands or report refresh instructions, tested versions, inputs, method, output lineage and any deviations. All paths refer to the participant's delivery repository.

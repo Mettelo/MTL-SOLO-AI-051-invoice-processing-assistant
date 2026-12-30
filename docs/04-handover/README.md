@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Score exact/normalised field match, complete-record accuracy and review rate; compare baseline vs improved extraction, give examples of errors and make a go/no-go recommendation.
+Decision: Choose whether to retain manual entry, use OCR as an assisted draft, or run a supervised pilot for selected fields. Never recommend unattended posting.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/recommendation.md` + runbook — 3 error cases, go/rework/pilot judgement, actual measured outcomes.

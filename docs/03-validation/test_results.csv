@@ -1,0 +1,6 @@
+test_id,procedure,expected,actual,evidence_path,status,defect,retest_date
+"T1 Split integrity","Intersect underlying IDs between train/dev and test.","Zero overlap; each evaluated source maps to one group.","","","NOT RUN","",""
+"T2 Invalid values","Fixture `2026-02-30`, `ABC` amount and missing invoice ref.","Null/invalid with explicit reason and review=true; no forced values.","","","NOT RUN","",""
+"T3 Ground-truth check","Manually compare 5 held-out field values against labels and originals.","Independent comparison agrees with reported matches; disagreements documented.","","","NOT RUN","",""
+"T4 Robustness","Compare two available quality variants of at least 5 same-document IDs, outside primary count.","Report per-variant accuracy without counting duplicates as independent; if absent mark blocked with evidence.","","","NOT RUN","",""
+"T5 Clean rerun","Run extraction and scoring from frozen test manifest.","Same test IDs and deterministic metrics; model variation documented.","","","NOT RUN","",""

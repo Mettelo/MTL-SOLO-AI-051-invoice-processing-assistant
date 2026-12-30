@@ -1,53 +1,61 @@
-# Mettelo Final Submission — MTL-IND-AI-001
+# Mettelo Solo Project — Final Submission | MTL-SOLO-AI-001
 
-**Project:** AI Invoice Processing Assistant
+Participant: [complete]
 
-**Participant:**
+Master specification URL: https://github.com/Mettelo/MTL-IND-AI-001-invoice-processing-assistant (record reviewed commit; use current canonical URL if renamed.)
 
-**Repository URL:**
+Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 
-**Final tag:** `v1.0-mettelo-submission`
+Designated Mettelo reviewer access: [verify]
 
-## 1. Business problem and decision
-Extract four invoice fields from scanned documents and flag uncertain or invalid values for human review.
+## 1. Commissioned decision
+Choose whether to retain manual entry, use OCR as an assisted draft, or run a supervised pilot for selected fields. Never recommend unattended posting.
 
-Can the prototype reliably reduce manual transcription for the selected document sample, and which fields still need human review?
+Actual scope and deviations: [complete]
 
-Your summary:
+## 2. Data/environment
+Exact source locator/version, licence/attribution, hash, data scope and actual row count, OS, dependencies, tested commands and actual paid-service spend: [complete]
 
-## 2. Data
-Source exact URL/version, original file(s), licence and attribution, scope/row count, grain and limitations (link manifest):
+## 3. Deliverable and acceptance evidence
+| Deliverable | Final-commit artefact/evidence | Actual result | Gate/status |
+|---|---|---|---|
+| D1 | [link] | [complete] | NOT RUN |
+| D2 | [link] | [complete] | NOT RUN |
+| D3 | [link] | [complete] | NOT RUN |
+| D4 | [link] | [complete] | NOT RUN |
+| D5 | [link] | [complete] | NOT RUN |
+| D6 | [link] | [complete] | NOT RUN |
 
-## 3. Method and implementation
-Briefly explain method, choices, baseline or independent check, setup/run instructions and link to code or artefact:
-
-## 4. Core deliverables
-- D1: Structured invoice register with reference, date, supplier, total, review flag and source ID. — [evidence link]()
-- D2: Reproducible extractor plus ground-truth comparison and error analysis. — [evidence link]()
-- D3: One-page accounts-payable handover explaining which fields can be trusted, which require review and why. — [evidence link]()
-
-## 5. Validation results
-| Mandatory evidence | Expected | Actual/result | Evidence path | Pass/fail |
+## 4. KPI outcomes
+| ID | Actual numerator/denominator or units | Value | Target status | Evidence |
 |---|---|---|---|---|
-| Test split contains no duplicate underlying documents or variants shared with development. | | | | |
-| Predicted fields are compared with the published ground truth; no forced guesses for missing fields. | | | | |
-| At least 20 distinct held-out invoices evaluated; report per-field and complete-record accuracy with denominators. | | | | |
-| Invalid amounts/dates trigger review and all records trace back to the document ID. | | | | |
+| K1 — Normalised field accuracy | [complete] | [complete] | NOT RUN | [link] |
+| K2 — Complete-record accuracy | [complete] | [complete] | NOT RUN | [link] |
+| K3 — Review rate | [complete] | [complete] | NOT RUN | [link] |
+| K4 — Field validity / traceability | [complete] | [complete] | NOT RUN | [link] |
 
-## 6. Business findings and next steps
-2–3 evidence-based findings; recommendation or review priorities; uncertainty:
+## 5. Test outcomes
+| Test | Actual observation | Pass/fail/blocked | Evidence and retest |
+|---|---|---|---|
+| T1 Split integrity | [complete] | NOT RUN | [link] |
+| T2 Invalid values | [complete] | NOT RUN | [link] |
+| T3 Ground-truth check | [complete] | NOT RUN | [link] |
+| T4 Robustness | [complete] | NOT RUN | [link] |
+| T5 Clean rerun | [complete] | NOT RUN | [link] |
 
-## 7. Limitations and reproducibility
-Hardware/software versions, runtime if relevant, instructions, source constraints, excluded work, failure modes:
+## 6. Decision and findings
+| Finding | Measured evidence | Implication / uncertainty |
+|---|---|---|
+| F1 | | |
+| F2 | | |
+| F3 | | |
 
-## 8. Individual contribution and assistance
-Link contribution record, explain independent work and any external/AI assistance:
+Two next actions: [complete]. Material risk or unanswered question: [complete]. Decision (ACCEPT / REWORK / BLOCKED; pilot status distinct): [complete].
 
-## Final QA
-- [ ] Source provenance, licence and attribution recorded.
-- [ ] All required deliverables linked and validated.
-- [ ] Core is reproducible without required paid services.
-- [ ] No unsupported claims or fabricated results.
-- [ ] No credentials or inappropriate raw files committed.
-- [ ] Designated Mettelo reviewer access verified.
-- [ ] Final version tagged and URL submitted.
+## 7. Reproducibility and contribution
+Actual tested run steps, clean rerun comparison, evidence link, assistance disclosure and contribution record: [complete].
+
+## 8. Reviewer rubric
+Score per dimension /100, gate outcomes AC1–AC6, critical defects and review decision: [complete by reviewer; self-review label if applicable].
+
+No completed tests/results from the challenge master. Unexecuted items remain NOT RUN/BLOCKED.
